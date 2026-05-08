@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "text",
+    "slug": "text-obsidian-gallery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "TEXT a besoin d'acceder a tes photos pour mettre a jour ta photo de profil."
+        }
+      ],
+      [
+        "expo-document-picker",
+        {
+          "iCloudContainerEnvironment": "Production"
+        }
+      ]
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
