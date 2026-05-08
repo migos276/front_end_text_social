@@ -4,23 +4,50 @@
     "slug": "text-obsidian-gallery",
     "version": "1.0.0",
     "orientation": "portrait",
+    "scheme": "textobsidiangallery",
     "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
     "plugins": [
-      [
-        "expo-image-picker",
-        {
-          "photosPermission": "TEXT a besoin d'acceder a tes photos pour mettre a jour ta photo de profil."
-        }
-      ],
-      [
-        "expo-document-picker",
-        {
-          "iCloudContainerEnvironment": "Production"
-        }
-      ]
+      ["expo-image-picker", {
+        "photosPermission": "TEXT a besoin d'acceder a tes photos pour mettre a jour ta photo de profil."
+      }],
+      ["expo-document-picker", {
+        "iCloudContainerEnvironment": "Production"
+      }]
     ],
-    "assetBundlePatterns": [
-      "**/*"
-    ]
+    "assetBundlePatterns": ["**/*"],
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "url": "https://u.expo.dev/7e2bf9c3-c5a6-43f6-a9c2-ee516666250b",
+      "enabled": true,
+      "fallbackToCacheTimeout": 0
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7e2bf9c3-c5a6-43f6-a9c2-ee516666250b"
+      }
+    },
+    "android": {
+      "package": "com.miguel276.textobsidiangallery",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.INTERNET",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.miguel276.textobsidiangallery",
+      "buildNumber": "1"
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
   }
 }
